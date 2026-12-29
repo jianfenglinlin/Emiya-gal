@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src https://api.bgm.tv; media-src data:; img-src data: https://t.vndb.org https://api.bgm.tv https://lain.bgm.tv https://lain.bangumi.tv; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<meta name="theme-color" content="@@THEME@@">
+<title>卫宫家今天的GAL</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Ctext y='51' font-size='52'%3E🌸%3C/text%3E%3C/svg%3E">
+<style>@@STYLE@@</style>
+</head>
+<body class="@@SCENE@@">
+<div id="backdrop" aria-hidden="true">
+ <video id="skyFilm" data-src="@@FILM@@" muted playsinline loop preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"></video>
+ <img alt="" id="sky" src="@@SKY@@" fetchpriority="high">
+</div>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="7.3"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 3 2 4v15q4-1.5 10 1.5c3-2 7-3 10-1.5V4Q17 3 12 6V20"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21S2 15 2 8a5 5 0 0110-1 5 5 0 0110 1c0 7-10 13-10 13Z"/></symbol>
+<symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M9 9a3 3 0 016 0c0 2.5-3 2.6-3 4.4M12 16.8v.2"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18L18 6"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+<symbol id="i-back" viewBox="0 0 24 24"><path d="M21 12H4m7-7-7 7 7 7"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M10 3Q10 11 2 12Q10 13 10 21Q11 13 19 12Q11 11 10 3ZM19 2v6M16 5h6"/></symbol>
+<symbol id="i-switch" viewBox="0 0 24 24"><path d="M3.5 10a8.7 8.7 0 0115-4L21 9m0-6v6h-6M20.5 14a8.7 8.7 0 01-15 4L3 15m0 6v-6h6"/></symbol>
+<symbol id="i-open" viewBox="0 0 24 24"><path d="M10 5H5a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2v-5M14 3h7v7M10 14 21 3"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20a7 6 0 0114 0M16 4a4 4 0 010 7M22 20q0-5-5-6"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M3 3l18 18M9 5q8-2 13 7-1 3-4 5m-3 1C9 21 4 17 2 12q1-3 4-5m4 3a3 3 0 004 4"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+<symbol id="i-flower" viewBox="0 0 24 24"><path d="M12 8C5-1 19-1 12 8C19-1 26 12 16 11C27 14 17 25 14 16C16 27 3 22 9 15C-1 21-2 6 8 10C-1 3 11-3 12 8Z"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="m4 3 8 .6 9 9L12.5 21l-9-9z"/><circle cx="8" cy="8" r="1"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M4 13l5 5L20 6"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13m7-13v13" stroke-width="3.5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.7 19 12 7 19.3Z" fill="currentColor" stroke-linejoin="round"/></symbol>
+<symbol id="i-contain" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M6 9h12v6H6z"/></symbol>
+<symbol id="i-cover" viewBox="0 0 24 24"><path d="M4 9V5h5m6 0h5v4M4 15v4h5m6 0h5v-4M4 5l6 5m10-5-6 5M4 19l6-5m10 5-6-5"/></symbol>
+</svg>
+<header class="homeHead">
+ <button class="glass navBtn" data-act="all"><svg class="ic"><use href="#i-book"/></svg><span>游戏库</span><strong id="total"></strong></button>
+ <div><button class="glass navBtn" data-act="favs"><svg class="ic pink"><use href="#i-heart"/></svg>我的收藏<span id="favN"></span></button>
+ <button class="glass iconBtn" aria-label="使用说明" title="使用说明" data-act="help"><svg class="ic"><use href="#i-help"/></svg></button></div>
+</header>
+<main id="main">
+ <div class="hero">
+   <h1>@@LOGO@@</h1>
+   <p class="motto">今天，想和怎样的她相遇？</p>
+   <form id="homeSearch" class="searchBox">
+     <svg class="ic"><use href="#i-search"/></svg>
+     <input type="text" id="query" aria-label="搜索游戏或角色特征" autocomplete="off" placeholder="试试「想攻略金发双马尾的妹妹」" maxlength="160">
+     <button type="button" class="iconBtn clear" aria-label="清空输入" data-act="clear" hidden><svg class="ic"><use href="#i-close"/></svg></button>
+     <label class="pick"><select id="searchType" aria-label="搜索范围"><option value="work">作品</option><option value="person">人物</option><option value="anime">动漫</option></select><svg class="ic"><use href="#i-down"/></svg></label>
+     <button class="primary searchSubmit"><span>找游戏</span><svg class="ic"><use href="#i-next"/></svg></button>
+   </form>
+   <div class="examples"><div id="prompts"></div><button class="swap" data-act="swap"><svg class="ic"><use href="#i-switch"/></svg>换一组</button></div>
+ </div>
+</main>
+<div class="filmTools" role="group" aria-label="背景设置" hidden>
+ <button type="button" id="motionToggle" aria-label="暂停背景"></button>
+ <button type="button" id="fitToggle" aria-label="显示完整背景"></button>
+</div>
+<dialog id="results" class="sheet" aria-label="搜索结果">
+ <div class="bar">
+   <button class="iconBtn" data-act="close" aria-label="返回首页"><svg class="ic"><use href="#i-back"/></svg></button>
+   <form class="searchBox small" id="again"><svg class="ic"><use href="#i-search"/></svg><input type="text" id="query2" placeholder="输入角色关键词或作品名" autocomplete="off" maxlength="160" aria-label="修改关键词"><label class="pick"><select id="searchType2" aria-label="搜索范围"><option value="work">作品</option><option value="person">人物</option><option value="anime">动漫</option></select><svg class="ic"><use href="#i-down"/></svg></label><button class="primary">搜索</button></form>
+   <button class="iconBtn" data-act="close" aria-label="关闭结果"><svg class="ic"><use href="#i-close"/></svg></button>
+ </div>
+ <div class="scroll" id="scrollList"><div id="resultTitle"></div><div id="cards"></div><div id="more"></div></div>
+</dialog>
+<dialog id="warning" class="ask" aria-labelledby="warnTitle">
+ <div class="warningPic"><svg class="ic"><use href="#i-eye"/></svg></div><h2 id="warnTitle">剧透预警</h2><p id="warnBody"></p>
+ <div class="buttons"><button class="neutral" autofocus data-act="close">先不看</button><button class="primary" id="go" data-act="confirm">继续查看</button></div>
+</dialog>
+<dialog id="detail" class="sheet" aria-label="作品详情">
+ <div class="bar"><button class="plain linkBtn" data-act="close"><svg class="ic"><use href="#i-back"/></svg><span id="detailBack">返回列表</span></button><strong id="detailName"></strong><button class="iconBtn" data-act="close" aria-label="关闭详情"><svg class="ic"><use href="#i-close"/></svg></button></div>
+ <div class="scroll" id="detailData"></div>
+</dialog>
+<dialog id="profile" class="sheet" aria-label="人物详情">
+ <div class="bar"><button class="linkBtn" data-act="backPerson"><svg class="ic"><use href="#i-back"/></svg><span>返回列表</span></button><strong>人物档案</strong><button class="iconBtn" aria-label="关闭人物详情" data-act="close"><svg class="ic"><use href="#i-close"/></svg></button></div>
+ <div class="scroll" id="profileData"></div>
+</dialog>
+<dialog id="guide"  class="sheet" aria-label="使用说明"><div class="bar"><h2>搜索小抄</h2><button class="iconBtn" data-act="close" aria-label="关闭使用说明"><svg class="ic"><use href="#i-close"/></svg></button></div><div class="scroll" id="guideData"></div></dialog>
+<div id="toast" role="status"></div>
+<script id="raw" type="application/json">@@CATALOG@@</script>
+<script>@@ENGINE@@
+@@UI@@</script>
+</body>
+</html>

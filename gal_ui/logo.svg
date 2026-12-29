@@ -1,0 +1,35 @@
+<svg viewBox="0 0 842 182" class="wordmark" role="img" aria-label="卫宫家今天的GAL" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="coral" x2="0" y2="1"><stop stop-color="#ff978e"/><stop offset="1" stop-color="#f65a83"/></linearGradient>
+ <linearGradient id="berry" x2="0" y2="1"><stop stop-color="#609ac5"/><stop offset="1" stop-color="#426a94"/></linearGradient>
+ <g id="han1">
+ <path transform="translate(40 46) rotate(-6 42 46)" d="M12 11 Q49 7 77 9 Q79 36 66 52 L56 49 M34 10 Q31 49 33 83 M3 85 Q45 79 86 82"/>
+ <path transform="translate(136 30) rotate(4 43 52)" d="M37 2l7 7 M7 30L8 19 Q47 12 83 15 L80 28 M23 35 Q45 30 67 32 L65 49 L23 51Z M43 53L40 64 M16 68 Q45 63 74 65 L73 87 Q43 85 18 90Z"/>
+ <path transform="translate(231 39) rotate(-4 46 47)" d="M42 1L49 7 M8 28L9 16Q46 10 86 14L83 26 M25 32Q48 28 69 30 M43 32 Q31 42 12 45 M40 40 Q62 57 49 86 Q46 92 34 86 M40 50 Q25 60 11 62 M45 64Q26 78 8 81 M75 42 Q68 51 56 54 Q69 71 86 77"/>
+ </g>
+ <g id="han2">
+ <path transform="translate(333 47) rotate(4 40 44)" d="M3 41 Q22 32 41 4 Q53 24 84 36 M36 38L45 45 M16 58Q36 55 66 54 Q60 73 41 88"/>
+ <path transform="translate(430 45) rotate(-5 42 43)" d="M14 12 Q47 6 73 10 M4 40 Q40 33 81 37 M42 12 C41 41 43 68 5 85 M43 44 Q57 77 81 83"/>
+ <path transform="translate(526 50) scale(.9) rotate(6 41 45)" d="M23 3L15 21 M6 24 Q20 20 36 21 L38 78 Q21 77 8 81Z M10 52 L34 49 M58 3Q55 18 45 33 M54 21Q72 17 88 18 Q91 61 81 84 Q78 90 65 84 M56 45 L65 56"/>
+ </g>
+ <g id="gal" transform="translate(625 50) skewX(-9)">
+ <path d="M56 17 C49 -6 12 0 9 43 C4 89 45 94 54 53 L36 52 M68 79 Q71 52 97 7 Q108 -6 122 76 M72 54Q96 47 120 50 M150 3 Q142 37 142 74 Q158 69 183 70"/>
+ </g>
+ <g id="letters"><use href="#han1"/><use href="#han2"/><use href="#gal"/></g>
+</defs>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <use href="#letters" stroke="#fffefb" stroke-width="25"/>
+  <use href="#gal" stroke="#fffefb" stroke-width="29"/>
+  <use href="#han1" stroke="url(#coral)" stroke-width="12"/>
+  <use href="#han2" stroke="url(#berry)" stroke-width="12"/>
+  <use href="#gal" stroke="url(#coral)" stroke-width="16"/>
+  <path d="M582 155C634 141 751 129 796 140" stroke="#fff" stroke-width="12"/>
+  <path d="M582 155C634 141 751 129 796 140" stroke="#ff92a4" stroke-width="5.5"/>
+  <path d="M33 72l-16 -8M40 52l-8 -13M824 76l11 -8" stroke="#fff" stroke-width="7"/>
+</g>
+<g stroke="white" stroke-width="4.5" stroke-linejoin="round">
+ <path fill="#ffce65" d="M326 16 Q327 30 340 31 Q328 34 327 48 Q325 35 312 33 Q324 29 326 16Z"/>
+ <path fill="#ffce65" d="M39 116 Q39 128 49 129 Q39 132 37 142 Q36 132 26 130 Q37 126 39 116Z"/>
+ <path fill="#fc7a93" d="M794 47C785 31 764 19 778 11Q788 6 794 20Q806 3 814 16Q822 29 794 47Z" transform="rotate(14 797 31)"/>
+ <path fill="#ffcf67" d="M812 106Q815 120 828 121Q815 124 812 137Q810 124 798 122Q810 119 812 106Z"/>
+</g></svg>
